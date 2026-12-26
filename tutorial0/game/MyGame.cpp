@@ -5,7 +5,7 @@ CMyGame::CMyGame(void)
 	// to initialise more sprites here use a comma-separated list
 {
 	// TODO: add initialisation here
-
+	//score is set to 0 in MyGame.h
 }
 
 CMyGame::~CMyGame(void)
@@ -45,7 +45,13 @@ void CMyGame::OnDraw(CGraphics* g)
 // one time initialisation
 void CMyGame::OnInitialize()
 {
-	
+	//load and assign image to ball+paddle sprites
+	//DOES NOT ACTUALLY PRODUCE IMAGE IN THE SCREEN - only assigns
+	ball.LoadImage("ball.bmp", CColor::Black());
+	ball.SetImage("ball.bmp");
+	paddle.LoadImage("paddle.bmp", CColor::Black());
+	paddle.SetImage("paddle.bmp");
+
 
 }
 

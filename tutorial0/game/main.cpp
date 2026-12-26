@@ -8,7 +8,7 @@ int main(int argc, char* argv[])
 {
 	//app.DebugMemoryLeaks();
 	app.OpenConsole();
-	app.OpenWindow(800, 600, "My Game!");
+	app.OpenWindow(800, 600, "Catch IT!");
 	//app.OpenFullScreen(800, 600, 32);
 	
 	app.SetClearColor(CColor::Black());
